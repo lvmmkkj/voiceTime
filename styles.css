@@ -1,0 +1,15 @@
+.vc-vt-content { display: flex; flex-direction: column; gap: 16px; padding-bottom: 8px; }
+.vc-vt-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.vc-vt-stat { display: flex; flex-direction: column; padding: 10px; border-radius: 8px; background: var(--background-secondary); }
+.vc-vt-stat-value { color: var(--text-normal); font-size: 18px; font-weight: 700; }
+.vc-vt-stat-label, .vc-vt-note, .vc-vt-day, .vc-vt-value { color: var(--text-muted); font-size: 12px; }
+.vc-vt-section { display: flex; flex-direction: column; gap: 6px; }
+.vc-vt-title { color: var(--header-secondary); font-size: 12px; font-weight: 700; text-transform: uppercase; }
+.vc-vt-chart { display: flex; align-items: flex-end; gap: 4px; height: 110px; padding: 8px; border-radius: 8px; background: var(--background-secondary); }
+.vc-vt-col { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; flex: 1; height: 100%; gap: 4px; }
+.vc-vt-bar { width: 100%; min-height: 2px; border-radius: 3px 3px 0 0; background: var(--brand-500); }
+.vc-vt-row { display: grid; grid-template-columns: 1fr 2fr 60px; align-items: center; gap: 8px; }
+.vc-vt-name { color: var(--text-normal); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.vc-vt-track { height: 8px; border-radius: 4px; background: var(--background-modifier-accent); overflow: hidden; }
+.vc-vt-fill { height: 100%; background: var(--brand-500); }
+.vc-vt-value { text-align: right; }
